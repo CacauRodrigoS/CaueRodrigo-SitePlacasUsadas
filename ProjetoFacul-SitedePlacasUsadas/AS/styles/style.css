@@ -1,0 +1,356 @@
+/* Estilização geral */
+
+body {
+    color: lawngreen;
+    background-color: black;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin: 0px;
+    padding: 0px;
+    overflow: auto;
+    padding-bottom: 60px;
+}
+
+/* Estilização Geral e Página Principal */
+
+.cabecalhoPrincipal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    padding: 20px;
+}
+
+.cabecalhoPrincipal img {
+    width: 120px;
+    height: 120px;
+    padding: 12px;
+}
+
+.menu {
+    color: white;
+    background-color: lawngreen;
+    width: 100%;
+    height: 40px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.menu a{
+    text-decoration: none;
+    padding: 10px;
+}
+
+.menu a.ativo{
+    color: black;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+}
+
+.menu a:hover:not(.ativo){
+    color: black;
+    background-color: rgba(147, 41, 235, 0.808);
+    border-radius: 10px;
+}
+
+.conteudoGeral h1,p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.produtosPrincipais {
+    display: inline;
+}
+
+.primeiraLinha {
+    display: flex;
+    justify-content: center;
+}
+
+.segundaLinha {
+    display: flex;
+    justify-content: center;
+}
+
+
+.produto {
+    display: grid;
+    padding: 10px;
+    text-align: center;
+    font-size: large;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.produto img {
+    width: 250px;
+    height: 250px;
+    justify-content: center;
+    border-radius: 15px;
+}
+
+.produto button {
+    text-decoration: none;
+    background-color: lawngreen;
+    color: black;
+    font-size: medium;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    justify-content: center;
+}
+
+.produto button:hover{
+   background-color: rgba(147, 41, 235, 0.808);
+}
+
+.modal {
+    position: absolute;
+    display: none;
+    left: 37%;
+    bottom: 0%;
+    width: 300px;
+    color: black;
+    background-color: lawngreen;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 25px 25px rgb(0 0 0 / 30%);
+}
+
+.modal #botaoXModal {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+#botaoXModal {
+    text-decoration: none;
+    background-color: red;
+    color: white;
+    padding: 5px;
+    margin: 2px;
+    border-radius: 5px;
+}
+
+.textosModal p, h2 {
+    text-align: center;
+} 
+
+/* Estilização Footer */
+
+footer {
+    position: fixed;
+    background-color: lawngreen;
+    bottom: 0;
+    padding: 10px;
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+footer img {
+    width: 35px;
+    height: 35px;
+    padding: 2px;
+}
+
+/* Estilização Formulário */
+
+.formulario {
+    display: flex;
+    justify-content: center;
+}
+
+.formularioCampo {
+    display: flex;
+}
+
+.formularioCampo img {
+    width: 25px;
+}
+
+.formularioCampo input {
+    border-radius: 5px;
+    margin: 0px 5px 10px 0px;
+    padding: 3px;
+}
+
+
+.botaoFormulario {
+    background-color: lawngreen;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.botaoFormulario:hover {
+    background-color: rgba(147, 41, 235, 0.808);
+}
+
+#botaoFormulario {
+    justify-content: center;
+}
+
+/* Estilização Sobre Nós */
+
+.textoQuemSomos {
+    display: inline;
+    text-align: center;
+    font-size: 25px;
+}
+
+.imagensQuemSomos img{
+   width: 350px;
+   height: 250px;
+   padding: 30px;
+   border-radius: 50px;
+}
+
+.imagensQuemSomos {
+    display: flex;
+    justify-content: center;
+}
+
+.listaQuemSomos {
+    font-size: 20px;
+}
+
+/* Estilização Mensagem Formulário */
+
+#mensagemFormularioPreenchido {
+    font-size: 30px;
+    text-align: center;
+}
+
+/* Estilização Tabela Produtos */
+
+.tabelaProdutos {
+    display: flex;
+    justify-content: center;
+    text-align: left;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.tabelaProdutos table {
+    background-color: rgb(26, 24, 24);
+    border-radius: 15px;
+}
+
+.tabelaProdutos th {
+    color: black;
+    background-color: lawngreen;
+    border-radius: 5px;
+}
+.tabelaProdutos td {
+    padding-right: 5px;
+}
+
+.imgTabelaProdutos {
+    width: 35px;
+    height: 35px;
+}
+
+#botaoLogout {
+    color: white;
+    background-color: red;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* Estilização Formulário */
+
+.formularioCadastro {
+    display: flex;
+    justify-content: center;
+}
+
+
+.formularioCampoCadastro {
+    color: black;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.formularioCampoCadastro input{
+    width: 300px;
+    height: 30px;
+    border-radius: 25px;
+    font-size: 20px;
+    margin: 10px;
+}
+
+.todosOsCamposCadastro {
+    background-color: lawngreen;
+    padding: 20px;
+    border-radius: 10px;
+    justify-content: center;
+}
+
+/* Estilização Lista Excluir Dados */
+
+.listaExcluirDados {
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.listaExcluirDados ul {
+    background-color: lawngreen;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+#botaoExcluirRegistro {
+    text-decoration: none;
+    color: white;
+    background-color: red;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    border-radius: 10px;
+}
+
+.botaoExcluirRegistro {
+    display: flex;
+    justify-content: center;
+}
+
+/* Estilização Botão Adicionar Registro */
+
+.botaoAdicionarRegistro {
+    display: flex;
+    justify-content: center;
+}
+
+.botaoAdicionarRegistro img {
+    width: 50px;
+    height: 50px;
+    margin: 10px;
+}
+
+/* Estilização Botão Alterar Status*/
+
+#botaoAlterarStatus {
+    text-decoration: none;
+    background-color: lawngreen;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 8px;
+}
+
+.alterarStatus {
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    padding: 10px;
+}
+
+.alterarStatus select {
+    padding: 10px;
+    margin-left: 10px;
+    border-radius: 5px;
+    font-size: 15px;
+}
+

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="icon" href="img/ico.png">
+    <script src="scripts/script.js"></script>
+    <title>Placas Usadas</title>
+</head>
+<body>
+    <div class="cabecalhoPrincipal">
+        <img src="img/imagemCabecalhoPrincipal.png" alt="ícone planeta terra">
+        <h1>PLACAS USADAS</h1>
+     </div>
+     <div class="menu">
+        <a class="ativo"  href="index.html">Página Principal</a>
+        <a href="products.php">Produtos</a>
+        <a href="login.html">Login</a>
+        <a href="about.html">Sobre</a>
+    </div>
+    <div class="conteudoGeral">
+        <h1>Principais produtos!!</h1>
+        <div class="produtosPrincipais">
+            <div class="primeiraLinha">
+                <div class="produto">
+                    <img src="img/5090.jpg" alt="imagem da placa de vídeo RTX 5090">
+                    <p>RTX 5090</p>
+                    <button type="button" onclick="abrirModal('RTX 5090')">Saiba mais!</button>
+                </div>
+                <div class="produto">
+                    <img src="img/5070.jpg" alt="imagem da placa de vídeo RTX 5070">
+                    <p>RTX 5070</p>
+                    <button type="button" onclick="abrirModal('RTX 5070')">Saiba mais!</button>
+                </div>
+                <div class="produto">
+                    <img src="img/4070.jpg" alt="imagem da placa de vídeo RTX 4070">
+                    <p>RTX 4070</p>
+                    <button type="button" onclick="abrirModal('RTX 4070')">Saiba mais!</button>
+                </div>
+            </div>
+            <div class="segundaLinha">
+                    <div class="produto">
+                    <img src="img/rx6600.jpg" alt="imagem da placa de vídeo rx6600">
+                    <p>RX6600</p>
+                    <button type="button" onclick="abrirModal('RX 6600')">Saiba mais!</button>
+                </div>
+                <div class="produto">
+                    <img src="img/rx590.jpg" alt="imagem da placa de vídeo RX590">
+                    <p>RX590</p>
+                    <button type="button" onclick="abrirModal('RX 590')">Saiba mais!</button>
+                </div>
+                <div class="produto">
+                    <img src="img/geforce1030.jpg" alt="imagem da placa de vídeo GEFORCE 1030">
+                    <p>GEFORCE 1030</p>
+                    <button type="button" onclick="abrirModal('GEFORCE 1030')">Saiba mais!</button>
+                </div>
+            </div>
+        </div>
+        <div class="modal" id="modalSaibaMais" style="display: none;">
+            <button onclick="fecharModal()" id="botaoXModal">X</button>
+            <div class="textosModal">
+                <h2 id="texto1"></h2>
+                <p id="texto2"></p>
+                <p id="texto3"></p>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <a href="#"><img src="img/iconInsta.png" alt=""></a>
+        <a href="#"><img src="img/iconFace.png" alt=""></a>
+        <a href="#"><img src="img/YouTube.png" alt=""></a>
+    </footer>
+</body>
+</html>
